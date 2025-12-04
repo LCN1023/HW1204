@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Carol\\OneDrive\\\u684C\u9762\\7n\\6.19\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C28DB24-FD3B-494D-9B46-1DCE94E2A917}|6.19\\6.19.vcxproj|C:\\Users\\Carol\\OneDrive\\\u684C\u9762\\7n\\6.19\\6.19\\6.19.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C28DB24-FD3B-494D-9B46-1DCE94E2A917}|6.19\\6.19.vcxproj|solutionrelative:6.19\\6.19.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "6.19.cpp",
+              "DocumentMoniker": "C:\\Users\\Carol\\OneDrive\\\u684C\u9762\\7n\\6.19\\6.19\\6.19.cpp",
+              "RelativeDocumentMoniker": "6.19\\6.19.cpp",
+              "ToolTip": "C:\\Users\\Carol\\OneDrive\\\u684C\u9762\\7n\\6.19\\6.19\\6.19.cpp",
+              "RelativeToolTip": "6.19\\6.19.cpp",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-04T02:29:02.717Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

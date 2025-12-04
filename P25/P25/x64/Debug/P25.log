@@ -1,0 +1,3 @@
+﻿  P25.cpp
+C:\Users\Carol\OneDrive\桌面\7n\P25\P25\P25.cpp(26,15): warning C4244: '引數': 將 'time_t' 轉換為 'unsigned int'，由於類型不同，可能導致資料遺失
+  P25.vcxproj -> C:\Users\Carol\OneDrive\桌面\7n\P25\x64\Debug\P25.exe

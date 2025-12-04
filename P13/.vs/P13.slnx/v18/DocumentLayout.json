@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Carol\\OneDrive\\\u684C\u9762\\7n\\P13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86947ABF-1D6B-4192-BF4F-97613E9A8D31}|P13\\P13.vcxproj|C:\\Users\\Carol\\OneDrive\\\u684C\u9762\\7n\\P13\\P13\\P13.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{86947ABF-1D6B-4192-BF4F-97613E9A8D31}|P13\\P13.vcxproj|solutionrelative:P13\\P13.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "P13.cpp",
+              "DocumentMoniker": "C:\\Users\\Carol\\OneDrive\\\u684C\u9762\\7n\\P13\\P13\\P13.cpp",
+              "RelativeDocumentMoniker": "P13\\P13.cpp",
+              "ToolTip": "C:\\Users\\Carol\\OneDrive\\\u684C\u9762\\7n\\P13\\P13\\P13.cpp",
+              "RelativeToolTip": "P13\\P13.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-04T02:15:56.345Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
